@@ -102,6 +102,8 @@
 @media(min-width:1001px) and (max-width:1180px){
 .site-header nav{position:absolute;top:82px;left:0;right:0;background:#fff;display:none;flex-direction:column;align-items:stretch;padding:18px 24px 28px;box-shadow:0 18px 30px rgba(0,30,60,.12);gap:0!important;max-height:calc(100vh - 70px);overflow:auto}
 .site-header nav.open{display:flex}
+.site-header nav{background:#081525;border-bottom:1px solid rgba(255,255,255,.1)}
+.site-header nav a{border-color:rgba(255,255,255,.1)}
 .site-header nav a{padding:13px 6px!important;border-bottom:1px solid var(--line);font-size:inherit!important}
 .nav-cta{text-align:center;margin-top:12px}
 .menu-button{width:46px;height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
@@ -115,6 +117,6 @@
 .mega li a{border:0!important;padding:4px 0!important}
 .mega-cat{font-size:13px}
 .site-header .op-btn{display:none}
-.site-header .bgm-btn{margin-left:auto}
+.site-header .bgm-btn{margin-left:auto;margin-right:6px}
 .nav-op{display:flex!important;align-items:center;gap:10px;color:var(--p-acc2)!important;background:none;border:0;font:inherit;cursor:pointer;text-align:left}
 }
